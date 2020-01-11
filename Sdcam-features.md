@@ -1,4 +1,4 @@
-The given solution of a sundial webcam - **Sdcam** - takes the following features:
+### The given solution of a sundial webcam - **Sdcam** - takes the following features:
 * Based on RaspberryPI (model Zero or PI 3/PI 4) + PI-cam, Python
 * Capture a live image at certain times
 * Calculate equation of time, equation of latitude, local apparent time
@@ -19,4 +19,8 @@ The given solution of a sundial webcam - **Sdcam** - takes the following feature
 * Sending night/cloudy and offline images
 * Storing image series by remote command
 * Blur part of live images preventing individual people recognition on public places.
-
+### The *ready to go Raspi* includes the following HW components:
+* RaspberryPI (model Zero or PI 3/PI 4) + PI-cam
+* SD-card with OS and configuration to operate Sdcam on boot
+* Two 1-wire temperature sensors
+* Power supply 110-240 VAC to 12 VDC, step-down converter to 5 VDC.
