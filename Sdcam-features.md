@@ -1,6 +1,7 @@
 The given solution of a sundial webcam - **Sdcam** - takes the following features:
 * Based on RaspberryPI (model Zero or PI 3/PI 4) + PI-cam, Python
 * Capture a live image at certain times
+* Calculate equation of time, equation of latitude, local apparent time
 * Crop the whole Raspi-Cam image
 * Make a second zoom/detail image
 * Apply ad-on-info as text to the cropped image
