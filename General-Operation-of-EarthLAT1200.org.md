@@ -1,0 +1,3 @@
+There is one server collecting all webcam live images and making them visible via a web-based front page. At this web page (which is https://EarthLAT1200.org) either automatically or manually live images of different sundials are shown.
+
+Every single sundial webcam (partnerstation) transmits periodically (e.g. every 2 min) a live image via FTP to the server. During the night no images are transferred. Additional actual info about the timing (UTC and the local sun's time LAT) and weather conditions (temperatures). Furthermore some description about the makers of the partnerstation are delivered.
